@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- 关键：让网页自动适配手机屏幕 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品信息</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "微软雅黑", sans-serif;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .info {
+      margin: 15px 0;
+      line-height: 1.6;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #666;
+      display: inline-block;
+      width: 80px;
+    }
+
+    img {
+      max-width: 100%;
+      margin: 15px 0;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>产品溯源信息</h1>
+
+    <div class="info">
+      <span class="label">产品名称：</span>
+      <span>XXX有机农产品</span>
+    </div>
+
+    <div class="info">
+      <span class="label">产地：</span>
+      <span>云南省 大理市</span>
+    </div>
+
+    <div class="info">
+      <span class="label">生产日期：</span>
+      <span>2026-03-27</span>
+    </div>
+
+    <div class="info">
+      <span class="label">检测结果：</span>
+      <span>合格 无农药残留</span>
+    </div>
+
+    <!-- 检测报告图片 -->
+    <div class="info">
+      <span class="label">检测报告：</span>
+    </div>
+    <img src="https://picsum.photos/400/300" alt="检测报告">
+
+    <div class="info">
+      <span class="label">企业名称：</span>
+      <span>XXX生态农业有限公司</span>
+    </div>
+  </div>
+</body>
+
+</html>
